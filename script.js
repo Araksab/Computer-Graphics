@@ -87,7 +87,6 @@ const sunlight = new TH.PointLight('#fff698', 2, 400, 1);
 sunlight.position.set(0, 0, -13);
 sunlight.castShadow = true;
 sunlight.shadow.mapSize.set(1024, 1024);
-sunlight.shadow.bias = -0.0005;
 
 // Environment: Ambient Light
 const ambientLight = new TH.AmbientLight('rgba(255, 243, 231, 0.25)', 0.7);
@@ -255,7 +254,7 @@ signStick.castShadow = true;
 scene.add(signStick);
 
 fontLoader.load('./assets/font/font.json', (font) => {
-    const textGeometry = new TextGeometry("Baskara's Picnic", {
+    const textGeometry = new TextGeometry("Picnic Rongawi", {
         font: font,
         size: 0.22,
         height: 0.02,
@@ -289,6 +288,7 @@ gltfLoader.load('./assets/objects/dolphin.glb', (gltf) => {
             child.receiveShadow = true;
         }
     });
+    dolphin.rotation.y = Math.PI / 2;
     dolphinOrbit.add(dolphin);
 });
 
@@ -316,7 +316,7 @@ sunOrbit.add(sunlight);
 function animate() {
     requestAnimationFrame(animate);
 
-    dolphinOrbit.rotation.x += -0.015;
+    dolphinOrbit.rotation.z += 0.015;
     sun.rotation.x += 0.01;
     sunOrbit.rotation.x += 0.0008;
 
