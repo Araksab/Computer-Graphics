@@ -1,7 +1,6 @@
 An interactive 3D coastal picnic scene built with **Three.js (r145)**. This project renders a small sandy island surrounded by reflective ocean water under a daytime skybox, complete with a picnic centerpiece, custom signage, and animated marine life orbiting around the island.
 
-![Uploading image.png…]()
-
+<img width="35" height="12" alt="image" src="https://github.com/user-attachments/assets/a8eff3e7-b3a8-42d9-ac75-1fa6f12ab0b3" />
 
 ## Features
 
